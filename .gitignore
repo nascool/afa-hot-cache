@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Model weights and large artifacts — never commit
+*.gguf
+*.safetensors
+*.bin
+modelstore/
+
+# Runtime state and evidence
+*.db
+*.sqlite
+reports/
+HANDOFF/
+logs/
+*.log
+
+# Secrets
+.env
+.env.*
+rclone.conf
+*.pem
+*.key
+*token*.json
+credentials*.json

@@ -1,0 +1,71 @@
+{
+  "kind": "afa_hotcache_run",
+  "started_at": "2026-09-06T04:48:14Z",
+  "env": {
+    "platform": "Kaggle TPU v5e-8 VM (CPU-only inference)",
+    "cpu": 224,
+    "shm_gb": 164.0,
+    "threads": "32"
+  },
+  "model": {
+    "quant": "MiniMax-M3-IQ2_M",
+    "source": "bartowski/MiniMax-M3-GGUF",
+    "shards": 4,
+    "total_gb": 145.6
+  },
+  "cache": {
+    "before": {
+      "bytes_total": 145576741344,
+      "bytes_present": 0,
+      "hit_ratio": 0.0,
+      "runnable": false
+    },
+    "after": {
+      "bytes_total": 145576741344,
+      "bytes_present": 145576741344,
+      "hit_ratio": 1.0,
+      "runnable": true
+    },
+    "per_shard": {
+      "MiniMax-M3-IQ2_M-00001-of-00004.gguf": {
+        "seconds": 464.4,
+        "mb_per_s": 86.0,
+        "ok": true
+      },
+      "MiniMax-M3-IQ2_M-00002-of-00004.gguf": {
+        "seconds": 424.5,
+        "mb_per_s": 94.2,
+        "ok": true
+      },
+      "MiniMax-M3-IQ2_M-00003-of-00004.gguf": {
+        "seconds": 447.3,
+        "mb_per_s": 87.7,
+        "ok": true
+      },
+      "MiniMax-M3-IQ2_M-00004-of-00004.gguf": {
+        "seconds": 263.7,
+        "mb_per_s": 100.3,
+        "ok": true
+      }
+    },
+    "t_cold_seconds": 1599.8
+  },
+  "t_server_ready_s": 18.1,
+  "infer": [
+    {
+      "prompt": "Berapa 12 x 15? Jawab singkat.",
+      "t_first_token_s": 6.17,
+      "t_total_s": 10.31,
+      "tokens": 27,
+      "gen_tok_s": 6.52
+    },
+    {
+      "prompt": "Sebutkan 3 ibu kota di Asia Tenggara.",
+      "t_first_token_s": 0.94,
+      "t_total_s": 32.04,
+      "tokens": 198,
+      "gen_tok_s": 6.37
+    }
+  ],
+  "verdict": "OK"
+}

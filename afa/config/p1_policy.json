@@ -1,0 +1,24 @@
+{
+  "azure": {
+    "candidate_regions": [
+      "eastus",
+      "eastus2",
+      "centralus",
+      "westus2",
+      "westus3"
+    ],
+    "idle_guard_minutes": 20,
+    "max_initial_experiment_hours": 1,
+    "paid_compute_requires_approval": true,
+    "unattended_vm_create": false
+  },
+  "durable_store": {
+    "drive_root_env": "AFA_DRIVE_ROOT",
+    "remote_env": "AFA_DRIVE_REMOTE",
+    "type": "rclone"
+  },
+  "laptop": {
+    "allow_large_model_download": false,
+    "max_external_download_bytes": 52428800
+  }
+}

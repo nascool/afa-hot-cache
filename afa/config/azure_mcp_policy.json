@@ -1,0 +1,14 @@
+{
+  "package": "@azure/mcp",
+  "version": "3.0.0-beta.39",
+  "server": "official-azure-mcp",
+  "transport": "stdio",
+  "read_only": true,
+  "confirmation_disabled": false,
+  "subscription_id_env": "AZURE_SUBSCRIPTION_ID",
+  "candidate_subscription_id": "00000000-0000-0000-0000-000000000000",
+  "candidate_subscription_role": "CANDIDATE",
+  "allowed_capabilities": ["subscription.inspect", "quota.inspect", "compute.inspect", "price.inspect", "resource.inspect"],
+  "write_policy": "DENY_ALL",
+  "automatic_fallback": false
+}
